@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Link Harvester</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <strong id="host">Link Harvester</strong>
+    <span>
+      <button id="rescan">Rescan</button>
+      <button id="settings">Settings</button>
+    </span>
+  </header>
+
+  <nav>
+    <button id="tab-results" class="active">Results</button>
+    <button id="tab-history">History</button>
+  </nav>
+
+  <p id="status" role="status"></p>
+
+  <main id="results">
+    <ul id="top" class="cards"></ul>
+    <details id="others-box" hidden>
+      <summary></summary>
+      <ul id="others"></ul>
+    </details>
+    <details id="hidden-box" hidden>
+      <summary></summary>
+      <ul id="hidden"></ul>
+    </details>
+  </main>
+
+  <main id="history" hidden>
+    <ul id="history-list"></ul>
+    <button id="clear-history">Clear history</button>
+  </main>
+
+  <script src="scorer.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>

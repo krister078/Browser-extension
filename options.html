@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Link Harvester settings</title>
+  <style>
+    body { max-width: 480px; margin: 30px auto; padding: 0 16px; font: 14px system-ui, sans-serif; }
+    label { display: block; margin: 16px 0 4px; font-weight: 600; }
+    input[type="number"], textarea { width: 100%; box-sizing: border-box; padding: 6px; font: inherit; }
+    button { margin-top: 16px; padding: 6px 16px; cursor: pointer; }
+    .error { color: #b91c1c; }
+    .ok { color: #15803d; }
+  </style>
+</head>
+<body>
+  <h1>Settings</h1>
+  <form id="form" novalidate>
+    <label for="min-size">Minimum size in MB (0 turns this filter off)</label>
+    <input id="min-size" type="number" min="0" max="100000" step="1">
+
+    <label for="blocked">Blocked domains (one per line, e.g. example.com)</label>
+    <textarea id="blocked" rows="6"></textarea>
+
+    <label><input id="show-hidden" type="checkbox"> Show the "Hidden" section</label>
+
+    <button type="submit">Save</button>
+  </form>
+  <p id="message" role="status"></p>
+
+  <script src="scorer.js"></script>
+  <script src="options.js"></script>
+</body>
+</html>
